@@ -438,8 +438,8 @@ export default function App() {
 
       {/* Top Header Section */}
       <View style={styles.header}>
-        <Text style={styles.title}>SPACE ESCAPE</Text>
-        <Text style={styles.subtitle}>RUNNER</Text>
+        <Text style={styles.title}>ASTRO</Text>
+        <Text style={styles.subtitle}>SURVIVOR</Text>
 
         <View style={styles.scoreBoard}>
           <Text style={styles.scoreLabel}>CURRENT SCORE</Text>

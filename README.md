@@ -1,4 +1,4 @@
-# Space Escape Runner 🚀
+# Astro Survivor 🚀
 
 A fast-paced, 2D arcade shooter and dodging game built with React Native and Expo. Pilot a sleek spaceship, dodge incoming asteroids, shoot them down for extra points, and compete for the highest score!
 

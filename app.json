@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "SpaceEscapeRunner",
-    "slug": "SpaceEscapeRunner",
+    "name": "Astro Survivor",
+    "slug": "AstroSurvivor",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
